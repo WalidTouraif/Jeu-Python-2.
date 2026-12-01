@@ -1,0 +1,1069 @@
+{
+  "tables": [
+    {
+      "name": "rarities",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "9_CEo5p5UnFMyJ9m4_3R9",
+          "name": "id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": false,
+          "primary": true,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "0fiD6LecSFVAinuwE8wHf",
+          "name": "name",
+          "type": "TEXT",
+          "comment": "",
+          "unique": true,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "Gvr73pt4BHYBaxnnkV-2j",
+          "name": "drop_rate",
+          "type": "REAL",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"drop_rate\" > 0 AND \"drop_rate\" <= 1"
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "id": "6rjvMWNmd6QsEAIyLJmlL",
+      "x": 1675.5556098090278,
+      "y": 1424.4443766276042
+    },
+    {
+      "name": "items",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "qO47_LiYmdPMDrTdPz2QM",
+          "name": "id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": false,
+          "primary": true,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "xeVC0J1g1CCdWfF5JhC4N",
+          "name": "name",
+          "type": "TEXT",
+          "comment": "",
+          "unique": true,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "WInhcmlkZHRw5CY2eeHkI",
+          "name": "description",
+          "type": "TEXT",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "GinTKCWb2Om8tjZxSVdL7",
+          "name": "item_type",
+          "type": "TEXT",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"item_type\" IN consommable AND arme AND armure AND accessoire"
+        },
+        {
+          "id": "0YmBnmM-yyrJMz9Jwxuo_",
+          "name": "rarity_id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "gaSlkVqtTib2Avxio2Eup",
+          "name": "effect_hp",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "0",
+          "check": ""
+        },
+        {
+          "id": "-ishQsXH_puEeel750NaA",
+          "name": "effect_attack",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "0",
+          "check": ""
+        },
+        {
+          "id": "OJwMpkRQ19BkEc2Qs4TDM",
+          "name": "effect_defense",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "0",
+          "check": ""
+        },
+        {
+          "id": "fglNLBdqNtY98uPDikPuJ",
+          "name": "consumable",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"consumable\" IN 0 AND 1"
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "id": "BAJ_ROTcvnCFyvLbUcXnt",
+      "x": 1220.8890516493057,
+      "y": 1384.8887939453125
+    },
+    {
+      "name": "characters",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "LPt45MbJrhkQGEaeAETQ8",
+          "name": "id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": false,
+          "primary": true,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "VaorwdIA5tu-GlhnYqiCk",
+          "name": "name",
+          "type": "TEXT",
+          "comment": "",
+          "unique": true,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "3Ew1RHbTo5GEdu8Vp3feN",
+          "name": "hp",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"hp\" > 0"
+        },
+        {
+          "id": "grae5OAM3icoUhg5gDZTk",
+          "name": "attack",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"attack\" >= 0"
+        },
+        {
+          "id": "VW4P0_ImkplIS-kZQWETG",
+          "name": "defense",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"defense\" >= 0"
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "id": "T-T7zyKAzNPwVgMPnpemV",
+      "x": 1469.7776692708335,
+      "y": 725.5555555555554
+    },
+    {
+      "name": "monsters",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "EvfirVSWxI_9dhjkkIWFo",
+          "name": "id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": false,
+          "primary": true,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "Lv8bX7OwzY_2tlTNuG2il",
+          "name": "name",
+          "type": "TEXT",
+          "comment": "",
+          "unique": true,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "indm9b8HPcGodVPmKEMPd",
+          "name": "hp",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"hp\" > 0"
+        },
+        {
+          "id": "cAb60RT6GZ0YBQ437sOxO",
+          "name": "attack",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"attack\" >= 0"
+        },
+        {
+          "id": "ncwKeZv1ULSOsD7ENMQZU",
+          "name": "defense",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"defense\" >= 0"
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "id": "_2NL_qERryL4FzVD6lW3H",
+      "x": 1421.7777235243052,
+      "y": 167.11113823784729
+    },
+    {
+      "name": "monster_dropables",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "K9eTEuxidqYjDe4-R0ZCN",
+          "name": "monster_id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": true,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "H3PTCJFeZIxFSGzPxU_pW",
+          "name": "item_id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": true,
+          "default": "",
+          "check": ""
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "id": "cKrwK9n-yX-2FNsxUPZBS",
+      "x": 944,
+      "y": 807
+    },
+    {
+      "name": "vagues",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "wxENOALPaDWoyaTQMr72N",
+          "name": "id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": false,
+          "primary": true,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "BzY8rQeyJkHht26B0oJY3",
+          "name": "start_number",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": true,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"start_number\" >= 1"
+        },
+        {
+          "id": "Sxm5H8SY5uPPJ3_89zMyk",
+          "name": "end_number",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": true,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": ""
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "id": "nUGguS3SQrkbWpJGsYMFt",
+      "x": 1430.6666124131948,
+      "y": -68.00000000000003
+    },
+    {
+      "name": "vague_monsters",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "QrnVpqbxLVJ4VWY_eW5J0",
+          "name": "vague_id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": true,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "m4FSaMT5A2bg-vQ1nwHrV",
+          "name": "monster_id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": true,
+          "default": "",
+          "check": ""
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "id": "YsUrMYTv2_SmrU-Xq3XPS",
+      "x": 641.7777777777778,
+      "y": -27.111056857638857
+    },
+    {
+      "name": "difficulty",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "QNkc7WEVnMwYi1ZtyXd7H",
+          "name": "lap",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": false,
+          "primary": true,
+          "default": "",
+          "check": "\"lap\" >= 1"
+        },
+        {
+          "id": "zVzUCreKiE6Et38VJzdqC",
+          "name": "health_multiplier",
+          "type": "REAL",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"health_multiplier\" > 0"
+        },
+        {
+          "id": "XRvrIO9OI-UpIJn86hdkx",
+          "name": "attack_multiplier",
+          "type": "REAL",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"attack_multiplier\" > 0"
+        },
+        {
+          "id": "TdQ3uuhSQqwSTLSv4Wrm-",
+          "name": "defense_multiplier",
+          "type": "REAL",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"defense_multiplier\" > 0"
+        },
+        {
+          "id": "9HLiq54qtaHsRymo3xuxy",
+          "name": "item_multiplier",
+          "type": "REAL",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"item_multiplier\" > 0"
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "id": "mFMYM7BMsCgYW1r_XxjaI",
+      "x": -448.88887532552087,
+      "y": 161.33332655164932
+    },
+    {
+      "name": "scores",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "a6Tv9vMoB9NmLHN03y27_",
+          "name": "id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": false,
+          "primary": true,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "SXLxtyp0JyJtn1ejj6C4t",
+          "name": "player_name",
+          "type": "TEXT",
+          "comment": "",
+          "unique": true,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "[object Object](`player_name`) BETWEEN 3 AND 20"
+        },
+        {
+          "id": "TwStbqauRGFFBeuyYxnsV",
+          "name": "score",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "0",
+          "check": "\"score\" >= 0"
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "id": "LD2VuWl5djY8oIwFG3V8A",
+      "x": -453.77779134114576,
+      "y": -101.77777099609375
+    },
+    {
+      "name": "saves",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "oPZTwt-vXDYE8v32BYoYl",
+          "name": "id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": false,
+          "primary": true,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "8zr4NLOEHiwa782JONz-p",
+          "name": "player_name",
+          "type": "TEXT",
+          "comment": "",
+          "unique": true,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "[object Object](`player_name`) BETWEEN 3 AND 20"
+        },
+        {
+          "id": "ztasE5o_CNdAkdr5faHDb",
+          "name": "score",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "0",
+          "check": "\"score\" >= 0"
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "id": "aig-kp_jAYH68rgCdGdAm",
+      "x": 1453.7777777777783,
+      "y": 454.8889295789931
+    },
+    {
+      "name": "save_equipe",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "9uiYCE5vrOhqAPALfY39_",
+          "name": "id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": false,
+          "primary": true,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "yaChfGvFOozvN2IJN_-Jq",
+          "name": "save_id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "C9EVaL3B2Zkxoca2TwWkP",
+          "name": "character_id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "_TsEq6y1GGYgU3dOZ-FCh",
+          "name": "hp",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"hp\" >= 0"
+        },
+        {
+          "id": "FdhT2RzWBuJz8o_DLZlqU",
+          "name": "attack",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"attack\" >= 0"
+        },
+        {
+          "id": "DkidJT7G_npFWLJmeCbDn",
+          "name": "defense",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"defense\" >= 0"
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [
+        {
+          "name": "save_equipe_unique_0",
+          "fields": [
+            "save_id",
+            "character_id"
+          ],
+          "id": 0
+        }
+      ],
+      "id": "KwCTUaVuog0Mf10tdGRdq",
+      "x": 341.3333062065974,
+      "y": 370.2222900390624
+    },
+    {
+      "name": "save_equipement",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "3y_n2Mllui0TBL29IWDFx",
+          "name": "save_equipe_id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": true,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "0r4vQtOuXs9tohvNJ9R-D",
+          "name": "item_id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": true,
+          "default": "",
+          "check": ""
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "id": "GOLzTnBMNjnIztYxxH279",
+      "x": -61.40993656285124,
+      "y": 1469.245007266352
+    },
+    {
+      "name": "save_monsters",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "wsAZygpPsfgVQE0WEiYqd",
+          "name": "id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": false,
+          "primary": true,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "13kpqOD7dGciEjUUt_IzL",
+          "name": "save_id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "q4I4F1cnoapcMg_4ZWm1H",
+          "name": "monster_id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "dmI62-qXissZXAlMjiysd",
+          "name": "hp",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "",
+          "check": "\"hp\" >= 0"
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "id": "p5eXepBnEGmonLHJ_Me9t",
+      "x": 668.4443088107636,
+      "y": 213.66670735677087
+    },
+    {
+      "name": "save_inventaire",
+      "comment": "",
+      "color": "#175e7a",
+      "fields": [
+        {
+          "id": "j4D7_CA0DAPnQhG5B45qF",
+          "name": "save_id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": true,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "BWgOCEeeR0f0tL6f3RSDk",
+          "name": "item_id",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": true,
+          "default": "",
+          "check": ""
+        },
+        {
+          "id": "8RjOLCOBj9PlSQ0GvSjkI",
+          "name": "quantity",
+          "type": "INTEGER",
+          "comment": "",
+          "unique": false,
+          "increment": false,
+          "notNull": true,
+          "primary": false,
+          "default": "1",
+          "check": "\"quantity\" > 0"
+        }
+      ],
+      "indices": [],
+      "uniqueConstraints": [],
+      "id": "aSBYasLQotXi2qohmY_xs",
+      "x": 740.587229676777,
+      "y": 938.6186892930274
+    }
+  ],
+  "relationships": [
+    {
+      "name": "fk_items_rarity_id_rarities",
+      "startTableId": "BAJ_ROTcvnCFyvLbUcXnt",
+      "endTableId": "6rjvMWNmd6QsEAIyLJmlL",
+      "fields": [
+        {
+          "startFieldId": "0YmBnmM-yyrJMz9Jwxuo_",
+          "endFieldId": "9_CEo5p5UnFMyJ9m4_3R9"
+        }
+      ],
+      "endFieldId": "9_CEo5p5UnFMyJ9m4_3R9",
+      "startFieldId": "0YmBnmM-yyrJMz9Jwxuo_",
+      "id": 0,
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action",
+      "cardinality": "many_to_one"
+    },
+    {
+      "name": "fk_monster_dropables_monster_id_monsters",
+      "startTableId": "cKrwK9n-yX-2FNsxUPZBS",
+      "endTableId": "_2NL_qERryL4FzVD6lW3H",
+      "fields": [
+        {
+          "startFieldId": "K9eTEuxidqYjDe4-R0ZCN",
+          "endFieldId": "EvfirVSWxI_9dhjkkIWFo"
+        }
+      ],
+      "endFieldId": "EvfirVSWxI_9dhjkkIWFo",
+      "startFieldId": "K9eTEuxidqYjDe4-R0ZCN",
+      "id": 1,
+      "updateConstraint": "No action",
+      "deleteConstraint": "Cascade",
+      "cardinality": "many_to_one"
+    },
+    {
+      "name": "fk_monster_dropables_item_id_items",
+      "startTableId": "cKrwK9n-yX-2FNsxUPZBS",
+      "endTableId": "BAJ_ROTcvnCFyvLbUcXnt",
+      "fields": [
+        {
+          "startFieldId": "H3PTCJFeZIxFSGzPxU_pW",
+          "endFieldId": "qO47_LiYmdPMDrTdPz2QM"
+        }
+      ],
+      "endFieldId": "qO47_LiYmdPMDrTdPz2QM",
+      "startFieldId": "H3PTCJFeZIxFSGzPxU_pW",
+      "id": 2,
+      "updateConstraint": "No action",
+      "deleteConstraint": "Cascade",
+      "cardinality": "many_to_one"
+    },
+    {
+      "name": "fk_vague_monsters_vague_id_vagues",
+      "startTableId": "YsUrMYTv2_SmrU-Xq3XPS",
+      "endTableId": "nUGguS3SQrkbWpJGsYMFt",
+      "fields": [
+        {
+          "startFieldId": "QrnVpqbxLVJ4VWY_eW5J0",
+          "endFieldId": "wxENOALPaDWoyaTQMr72N"
+        }
+      ],
+      "endFieldId": "wxENOALPaDWoyaTQMr72N",
+      "startFieldId": "QrnVpqbxLVJ4VWY_eW5J0",
+      "id": 3,
+      "updateConstraint": "No action",
+      "deleteConstraint": "Cascade",
+      "cardinality": "many_to_one"
+    },
+    {
+      "name": "fk_vague_monsters_monster_id_monsters",
+      "startTableId": "YsUrMYTv2_SmrU-Xq3XPS",
+      "endTableId": "_2NL_qERryL4FzVD6lW3H",
+      "fields": [
+        {
+          "startFieldId": "m4FSaMT5A2bg-vQ1nwHrV",
+          "endFieldId": "EvfirVSWxI_9dhjkkIWFo"
+        }
+      ],
+      "endFieldId": "EvfirVSWxI_9dhjkkIWFo",
+      "startFieldId": "m4FSaMT5A2bg-vQ1nwHrV",
+      "id": 4,
+      "updateConstraint": "No action",
+      "deleteConstraint": "Cascade",
+      "cardinality": "many_to_one"
+    },
+    {
+      "name": "fk_save_equipe_save_id_saves",
+      "startTableId": "KwCTUaVuog0Mf10tdGRdq",
+      "endTableId": "aig-kp_jAYH68rgCdGdAm",
+      "fields": [
+        {
+          "startFieldId": "yaChfGvFOozvN2IJN_-Jq",
+          "endFieldId": "oPZTwt-vXDYE8v32BYoYl"
+        }
+      ],
+      "endFieldId": "oPZTwt-vXDYE8v32BYoYl",
+      "startFieldId": "yaChfGvFOozvN2IJN_-Jq",
+      "id": 5,
+      "updateConstraint": "No action",
+      "deleteConstraint": "Cascade",
+      "cardinality": "many_to_one"
+    },
+    {
+      "name": "fk_save_equipe_character_id_characters",
+      "startTableId": "KwCTUaVuog0Mf10tdGRdq",
+      "endTableId": "T-T7zyKAzNPwVgMPnpemV",
+      "fields": [
+        {
+          "startFieldId": "C9EVaL3B2Zkxoca2TwWkP",
+          "endFieldId": "LPt45MbJrhkQGEaeAETQ8"
+        }
+      ],
+      "endFieldId": "LPt45MbJrhkQGEaeAETQ8",
+      "startFieldId": "C9EVaL3B2Zkxoca2TwWkP",
+      "id": 6,
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action",
+      "cardinality": "many_to_one"
+    },
+    {
+      "name": "fk_save_equipement_save_equipe_id_save_equipe",
+      "startTableId": "GOLzTnBMNjnIztYxxH279",
+      "endTableId": "KwCTUaVuog0Mf10tdGRdq",
+      "fields": [
+        {
+          "startFieldId": "3y_n2Mllui0TBL29IWDFx",
+          "endFieldId": "9uiYCE5vrOhqAPALfY39_"
+        }
+      ],
+      "endFieldId": "9uiYCE5vrOhqAPALfY39_",
+      "startFieldId": "3y_n2Mllui0TBL29IWDFx",
+      "id": 7,
+      "updateConstraint": "No action",
+      "deleteConstraint": "Cascade",
+      "cardinality": "many_to_one"
+    },
+    {
+      "name": "fk_save_equipement_item_id_items",
+      "startTableId": "GOLzTnBMNjnIztYxxH279",
+      "endTableId": "BAJ_ROTcvnCFyvLbUcXnt",
+      "fields": [
+        {
+          "startFieldId": "0r4vQtOuXs9tohvNJ9R-D",
+          "endFieldId": "qO47_LiYmdPMDrTdPz2QM"
+        }
+      ],
+      "endFieldId": "qO47_LiYmdPMDrTdPz2QM",
+      "startFieldId": "0r4vQtOuXs9tohvNJ9R-D",
+      "id": 8,
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action",
+      "cardinality": "many_to_one"
+    },
+    {
+      "name": "fk_save_monsters_save_id_saves",
+      "startTableId": "p5eXepBnEGmonLHJ_Me9t",
+      "endTableId": "aig-kp_jAYH68rgCdGdAm",
+      "fields": [
+        {
+          "startFieldId": "13kpqOD7dGciEjUUt_IzL",
+          "endFieldId": "oPZTwt-vXDYE8v32BYoYl"
+        }
+      ],
+      "endFieldId": "oPZTwt-vXDYE8v32BYoYl",
+      "startFieldId": "13kpqOD7dGciEjUUt_IzL",
+      "id": 9,
+      "updateConstraint": "No action",
+      "deleteConstraint": "Cascade",
+      "cardinality": "many_to_one"
+    },
+    {
+      "name": "fk_save_monsters_monster_id_monsters",
+      "startTableId": "p5eXepBnEGmonLHJ_Me9t",
+      "endTableId": "_2NL_qERryL4FzVD6lW3H",
+      "fields": [
+        {
+          "startFieldId": "q4I4F1cnoapcMg_4ZWm1H",
+          "endFieldId": "EvfirVSWxI_9dhjkkIWFo"
+        }
+      ],
+      "endFieldId": "EvfirVSWxI_9dhjkkIWFo",
+      "startFieldId": "q4I4F1cnoapcMg_4ZWm1H",
+      "id": 10,
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action",
+      "cardinality": "many_to_one"
+    },
+    {
+      "name": "fk_save_inventaire_save_id_saves",
+      "startTableId": "aSBYasLQotXi2qohmY_xs",
+      "endTableId": "aig-kp_jAYH68rgCdGdAm",
+      "fields": [
+        {
+          "startFieldId": "j4D7_CA0DAPnQhG5B45qF",
+          "endFieldId": "oPZTwt-vXDYE8v32BYoYl"
+        }
+      ],
+      "endFieldId": "oPZTwt-vXDYE8v32BYoYl",
+      "startFieldId": "j4D7_CA0DAPnQhG5B45qF",
+      "id": 11,
+      "updateConstraint": "No action",
+      "deleteConstraint": "Cascade",
+      "cardinality": "many_to_one"
+    },
+    {
+      "name": "fk_save_inventaire_item_id_items",
+      "startTableId": "aSBYasLQotXi2qohmY_xs",
+      "endTableId": "BAJ_ROTcvnCFyvLbUcXnt",
+      "fields": [
+        {
+          "startFieldId": "BWgOCEeeR0f0tL6f3RSDk",
+          "endFieldId": "qO47_LiYmdPMDrTdPz2QM"
+        }
+      ],
+      "endFieldId": "qO47_LiYmdPMDrTdPz2QM",
+      "startFieldId": "BWgOCEeeR0f0tL6f3RSDk",
+      "id": 12,
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action",
+      "cardinality": "many_to_one"
+    }
+  ],
+  "notes": [],
+  "subjectAreas": [],
+  "views": [],
+  "database": "sqlite",
+  "title": "BDD Jeu de combat par vagues"
+}
