@@ -61,3 +61,56 @@ class Game:
 
             if Affichage.display_vue(VueGameOver(), 2) == 1:
                 self.Exit()
+
+ def SaveGame(self):
+        db = self.mongoClient["game_db"]
+        equipe = [CharacterSaveDB(p.name, p.hp, p.equipement) for p in self.player.team]
+        monsters = [MonsterSaveDB(m.name, m.hp) for m in self.vague.monsters]
+        save = SaveDB(self.player.name, self.player.score, equipe, monsters, self.player.inventory)
+
+        db["saves"].delete_one({"player_name": self.player.name})
+        db["saves"].insert_one(save.__dict__())
+
+    def LoadGame(self):
+        db = self.mongoClient["game_db"]
+        docs = list(db["saves"].find())
+        if len(docs) == 0:
+            Affichage.console.print(Affichage.show_error("Aucune sauvegarde disponible"))
+            Affichage.demander_input("Appuyez sur Entrée pour continuer...")
+            return
+
+        items = get_items()
+        sauvegardes = []
+        for d in docs:
+            equipe = [CharacterSaveDB(p["name"], p["hp"], [items[nom] for nom in p["equipement"]]) for p in d["equipe"]]
+            monsters = [MonsterSaveDB(m["name"], m["hp"]) for m in d["monsters"]]
+            inventaire = [items[nom] for nom in d["inventaire"]]
+            sauvegardes.append(SaveDB(d["player_name"], d["score"], equipe, monsters, inventaire))
+
+        index = Affichage.display_vue(VueChargerSauvegarde(sauvegardes), len(sauvegardes))
+        if index is None:
+            return
+        d = docs[index]
+
+        player = Player(d["player_name"])
+        player.score = d["score"]
+        persos = get_characters()
+        for s in d["equipe"]:
+            for perso in persos:
+                if perso.name == s["name"]:
+                    for nom in s["equipement"]:
+                        perso.EquipItem(items[nom])
+                    perso.hp = s["hp"]
+                    player.team.append(perso)
+        player.inventory = [items[nom] for nom in d["inventaire"]]
+
+        vague = Vague()
+        vague.vague_actuel = d["score"] + 1
+        vague.PickEnemies(get_vague_monsters(vague.vague_actuel))
+        for s in d["monsters"]:
+            for monstre in vague.monsters:
+                if monstre.name == s["name"]:
+                    monstre.hp = s["hp"]
+
+        self.player = player
+        self.vague = vague
