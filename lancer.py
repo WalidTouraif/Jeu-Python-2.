@@ -62,7 +62,7 @@ class Game:
             if Affichage.display_vue(VueGameOver(), 2) == 1:
                 self.Exit()
 
- def SaveGame(self):
+    def SaveGame(self):
         db = self.mongoClient["game_db"]
         equipe = [CharacterSaveDB(p.name, p.hp, p.equipement) for p in self.player.team]
         monsters = [MonsterSaveDB(m.name, m.hp) for m in self.vague.monsters]
@@ -114,3 +114,18 @@ class Game:
 
         self.player = player
         self.vague = vague
+
+    def ShowLeaderboard(self):
+        db = self.mongoClient["game_db"]
+        docs = db["scores"].find().sort("score", pymongo.DESCENDING).limit(3)
+        scores = [ScoreDB(d["player_name"], d["score"]) for d in docs]
+        Affichage.display_vue(VueLeaderboard(scores), 1)
+
+    def Exit(self):
+        self.mongoClient.close()
+        Affichage.display_vue(VueQuitter(), 1)
+        exit()
+
+
+game = Game()
+game.LaunchGame()
