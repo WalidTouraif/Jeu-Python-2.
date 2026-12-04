@@ -26,3 +26,28 @@ RarityList = [
 	Rarity(name="épique", drop_rate=0.04),
 	Rarity(name="légendaire", drop_rate=0.01),
 ]
+
+ItemList = [
+	Item("Potion de soin", "consommable", "commune", {"hp": 50}, True),
+	Item("Épée en fer rouillée", "arme", "commune", {"attack": 5}, False),
+	Item("Bouclier en bois", "armure", "commune", {"defense": 3}, False),
+	Item("Anneau magique", "accessoire", "rare", {"attack": 10, "defense": 5}, False),
+	Item("Bouclier en acier", "armure", "rare", {"defense": 10}, False),
+	Item("Arc long", "arme", "rare", {"attack": 12}, False),
+	Item("Dague empoisonnée", "arme", "épique", {"attack": 20}, False),
+	Item("Bouclier en mithril", "armure", "épique", {"defense": 20}, False),
+	Item("Excalibur", "arme", "légendaire", {"attack": 150, "defense": -50}, False),
+	Item("Cape d'invisibilité", "armure", "épique", {"defense": 20}, False),
+	Item("Bottes de vitesse", "armure", "rare", {"defense": 5, "attack": 5}, False),
+	Item("Lame Vorpaline", "arme", "légendaire", {"attack": 200, "defense": -500}, False),
+	Item("Grande potion de soin", "consommable", "rare", {"hp": 150}, True),
+	Item("Élixir de force", "consommable", "rare", {"attack": 10}, True),
+	Item("Hache de guerre", "arme", "rare", {"attack": 15}, False),
+	Item("Casque en fer", "armure", "commune", {"defense": 4}, False),
+	Item("Amulette du dragon", "accessoire", "épique", {"attack": 15, "defense": 15}, False),
+	Item("Bâton de l'archimage", "arme", "légendaire", {"attack": 120, "hp": 50}, False),
+]
+
+
+
+
