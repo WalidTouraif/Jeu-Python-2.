@@ -19,3 +19,10 @@ CharacterList = [
 	CharacterDB(name="Samouraï", hp=100, defense=10, attack=21),
 	CharacterDB(name="Templier", hp=115, defense=14, attack=16),
 ]
+
+RarityList = [
+	Rarity(name="commune", drop_rate=0.7),
+	Rarity(name="rare", drop_rate=0.25),
+	Rarity(name="épique", drop_rate=0.04),
+	Rarity(name="légendaire", drop_rate=0.01),
+]
